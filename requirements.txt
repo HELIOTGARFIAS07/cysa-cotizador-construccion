@@ -1,5 +1,0 @@
-streamlit==1.38.0
-pandas==2.2.2
-plotly==5.22.0
-fpdf2==2.7.9
-Pillow==10.4.0
